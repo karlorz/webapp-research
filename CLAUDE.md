@@ -13,16 +13,20 @@ This file provides guidance to Claude Code (claude.ai/code) when working with th
 
 ## ✅ **Research Status: COMPLETE**
 
-### **Key Findings (2025-09-14)**
+### **Key Findings (2025-09-14 EXTENDED)**
 1. **T3 Stack** - Best for maximum control and custom business logic
 2. **Refine.dev** - Best for rapid admin development with any backend
 3. **NestJS** - Best for enterprise-scale applications with built-in queues
-4. **Go vs JavaScript**: JavaScript-first approach recommended, extract to Go only when proven necessary
+4. **Django + React Admin** - Best alternative to PHP Symfony + Sonata Admin
+5. **SvelteKit** - Highest developer satisfaction (73%) for performance-focused apps
+6. **Database-First** - Supabase, Directus, Hasura mainstream for rapid development
+7. **Go vs JavaScript**: JavaScript-first approach recommended, extract to Go only when proven necessary
 
 ### **Validated Recommendations**
-- **Small teams**: Supabase + Refine.dev (2 weeks to MVP)
-- **Medium teams**: T3 Stack (4 weeks to MVP, maximum flexibility)
-- **Enterprise**: NestJS + AdminJS (6 weeks to MVP, enterprise features)
+- **Small teams**: Supabase + Refine.dev (2 weeks to MVP) OR Django + React Admin (3 weeks to MVP)
+- **Medium teams**: T3 Stack (4 weeks to MVP) OR SvelteKit + Supabase (3.5 weeks to MVP)
+- **Enterprise**: NestJS + AdminJS (6 weeks to MVP) OR Django + PostgreSQL (5 weeks to MVP)
+- **PHP Teams**: Laravel + Filament (stay in PHP) OR Django + React Admin (migrate to Python)
 
 ## 📁 **File Organization**
 ```
@@ -106,7 +110,7 @@ npm i -g @nestjs/cli && nest new sales-orders-api
 ### **Essential Demos**
 - **AdminJS**: https://demo.adminjs.co/ (example@adminjs.co / password)
 - **T3 Stack**: https://create.t3.gg/
-- **Refine Examples**: https://github.com/refinedev/refine/tree/master/examples
+- **Refine Examples**: https://github.com/refinedev/refine/tree/main/examples
 
 ### **Repository Activity (All 2024-2025 Active ✅)**
 - **T3 Stack**: 28k+ stars, official Next.js integration

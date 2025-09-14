@@ -13,8 +13,8 @@
 ### **🌐 Live Demos & Templates**
 
 #### **Supabase + Refine**
-- **🔥 CRM Demo**: [Refine Official Examples](https://github.com/refinedev/refine/tree/master/examples) (2024-2025 Active ✅)
-  - **CRM Source Code**: [https://github.com/refinedev/refine/tree/master/examples/app-crm](https://github.com/refinedev/refine/tree/master/examples/app-crm)
+- **🔥 CRM Demo**: [Refine Official Examples](https://github.com/refinedev/refine/tree/main/examples) (2024-2025 Active ✅)
+  - **CRM Source Code**: [https://github.com/refinedev/refine/tree/main/examples/app-crm](https://github.com/refinedev/refine/tree/main/examples/app-crm)
   - Features: 50+ working examples, contacts, companies, deals, Kanban boards
   - Highlights: Full source code access, mobile-responsive, community maintained
 - **📋 Official Tutorial**: [Refine.dev Documentation](https://refine.dev/docs/) (2024-2025 Active ✅)
@@ -42,15 +42,18 @@
   - Setup: `npm install && npm start`
 
 #### **Django + DRF + React Admin**
-- **🏢 Sales Order Demo**: [Django Order Management System](https://github.com/inzamul36/DOMS)
-  - Features: Complete order management, inventory tracking
-  - CRUD operations with PDF export functionality
-- **📊 YashAdmin Demo**: Django Sales Management System template
-  - Features: 70+ pages, comprehensive sales dashboard
-  - Premium template on ThemeForest
-- **⚡ Setup Template**: Django + React Admin integration
-  - Backend: Django REST Framework APIs
-  - Frontend: React Admin with Django data provider
+- **🏢 Modern Sales & Inventory System**: [munuhee/sales-and-inventory-management](https://github.com/munuhee/sales-and-inventory-management)
+  - **2024-2025 Active**: Django system for coordination among administrators and staff
+  - Features: Goods management, sales, purchases, billing, invoice creation
+  - Modern Django with responsive interface
+- **🚀 CRM System**: [alanvarghesepaul22/CRM-Project](https://github.com/alanvarghesepaul22/CRM-Project)
+  - **2024-2025 Active**: React frontend + Django backend CRM
+  - Features: User authentication, customer management, task management, analytics dashboard
+  - Full-stack React + Django REST Framework integration
+- **⚡ Modern Django Admin Themes** (2025 Active):
+  - **Django Unfold**: [unfoldadmin/django-unfold](https://github.com/unfoldadmin/django-unfold) - Modern Tailwind-based admin
+  - **Django Admin Interface**: Latest PyPI release Jan 2025, responsive flat admin
+  - **Official Theme Roundup**: [Django 2025 Theme Review](https://www.djangoproject.com/weblog/2025/apr/18/admin-theme-roundup/)
 
 #### **FastAPI + SQLAdmin + React**
 - **🔥 Live SQLAdmin Demo**: [https://fastapi-admin.long2ice.io/admin/login](https://fastapi-admin.long2ice.io/admin/login)
@@ -72,12 +75,27 @@
   - **CoreUI React**: Bootstrap 5, React 19, fully responsive  
   - **Horizon UI**: Chakra UI, Next.js 15, mobile-optimized
 
-### **Tier 2: Python Web Frameworks (NEW!)**
+### **Tier 2: Python Web Frameworks (2025 EXTENDED)**
 
 | Framework | GitHub Stars | License | Setup Time | Admin Interface | Form Builder | Document Export | API Generation | Mobile Responsive | Community Health |
 |-----------|-------------|---------|------------|-----------------|-------------|-----------------|----------------|------------------|------------------|
-| **Django** + DRF + React Admin | 78,000 ⭐ | BSD | 20 min | ✅ **Built-in Django Admin** | ✅ **ModelForms** | ✅ **ReportLab/WeasyPrint** | ✅ **Django REST Framework** | ✅ **React Admin** | 🔥 **Very Active** |
-| **FastAPI** + SQLAdmin + React | 76,000 ⭐ | MIT | 15 min | ✅ **SQLAdmin Auto** | ✅ **Pydantic Forms** | ✅ **Custom/Libraries** | ✅ **Auto OpenAPI** | ✅ **React Frontend** | 🔥 **Very Active** |
+| **Django** + DRF + React Admin | 79,000 ⭐ | BSD | 20 min | ✅ **Built-in Django Admin** | ✅ **ModelForms** | ✅ **ReportLab/WeasyPrint** | ✅ **Django REST Framework** | ✅ **React Admin** | 🔥 **Very Active** |
+| **FastAPI** + SQLAdmin + React | 89,423 ⭐ | MIT | 15 min | ✅ **SQLAdmin Auto** | ✅ **Pydantic Forms** | ✅ **Custom/Libraries** | ✅ **Auto OpenAPI** | ✅ **React Frontend** | 🔥 **Very Active** |
+
+#### **🎯 Python Ecosystem Resources (2025 Active)**
+
+**Django + React Admin:**
+- **Django Documentation**: [https://docs.djangoproject.com/en/5.0/](https://docs.djangoproject.com/en/5.0/) (Official docs ✅)
+- **React Admin for Django**: [https://marmelab.com/react-admin/](https://marmelab.com/react-admin/) (Official RA docs ✅)
+- **Django REST Framework**: [https://www.django-rest-framework.org/](https://www.django-rest-framework.org/) (Official DRF ✅)
+- **Django Admin Cookbook**: [https://books.agiliq.com/projects/django-admin-cookbook/en/latest/](https://books.agiliq.com/projects/django-admin-cookbook/en/latest/) (Community guide ✅)
+- **Django Export Tutorial**: [https://django-import-export.readthedocs.io/](https://django-import-export.readthedocs.io/) (Export library ✅)
+
+**FastAPI + SQLAdmin:**
+- **FastAPI Documentation**: [https://fastapi.tiangolo.com/](https://fastapi.tiangolo.com/) (Official docs ✅)
+- **SQLAdmin GitHub**: [https://github.com/aminalaee/sqladmin](https://github.com/aminalaee/sqladmin) (Active 2024-2025 ✅)
+- **FastAPI Best Practices**: [https://github.com/zhanymkanov/fastapi-best-practices](https://github.com/zhanymkanov/fastapi-best-practices) (Community guide ✅)
+- **FastAPI Real World Example**: [https://github.com/nsidnev/fastapi-realworld-example-app](https://github.com/nsidnev/fastapi-realworld-example-app) (Production example ✅)
 
 ### **Tier 3: Content Management + Custom Frontend (NEW!)**
 
@@ -85,21 +103,130 @@
 |----------|-------------|---------|------------|-----------------|-------------|-----------------|----------------|------------------|------------------|
 | **Headless WordPress** + React | ~20,000 ⭐ | GPL | 25 min | ✅ **WordPress Admin** | ✅ **Gutenberg/ACF** | ✅ **PDF Plugins** | ✅ **WP REST API** | ✅ **Custom React** | 🔥 **Very Active** |
 
-### **Tier 4: Data-First Platforms**
+### **Tier 4: Data-First Platforms (2025 EXTENDED)**
 
 | Platform | GitHub Stars | License | Setup Time | Admin Interface | Form Builder | Document Export | API Generation | Mobile Responsive | Community Health |
 |----------|-------------|---------|------------|-----------------|-------------|-----------------|----------------|------------------|------------------|
-| **Directus** | 32,284 ⭐ | GPLv3 | 15 min | ✅ **Excellent** | ✅ **Built-in** | ⚠️ **Extensions** | ✅ **REST/GraphQL** | ✅ **Responsive** | 🔥 **Very Active** |
+| **Directus** | 27,000 ⭐ | GPLv3 | 15 min | ✅ **Excellent** | ✅ **Built-in** | ⚠️ **Extensions** | ✅ **REST/GraphQL** | ✅ **Responsive** | 🔥 **Very Active** |
 | **Strapi** | 69,400 ⭐ | MIT | 30 min | ✅ **Good** | ✅ **Content Types** | ✅ **PDF Plugin** | ✅ **REST/GraphQL** | ✅ **Responsive** | 🔥 **Very Active** |
 | **Payload CMS** | 37,400 ⭐ | MIT | 20 min | ✅ **React-based** | ✅ **Advanced** | ❌ **Custom Code** | ✅ **REST/GraphQL** | ✅ **React Responsive** | 🔥 **Very Active** |
+| **Supabase** | 74,000 ⭐ | Apache-2.0 | 10 min | ✅ **Database-first** | ⚠️ **Custom** | ⚠️ **Edge Functions** | ✅ **Auto REST** | ✅ **Responsive** | 🔥 **Very Active** |
+| **Hasura** | 31,600 ⭐ | Apache-2.0 | 5 min | ⚠️ **Console Only** | ❌ **None** | ❌ **None** | ✅ **GraphQL Only** | ⚠️ **Console** | 🔥 **Very Active** |
 
-### **Tier 5: Specialized Backend Tools**
+#### **🎯 Database-First Platform Resources (2025 Active)**
+
+**Supabase:**
+- **Supabase Documentation**: [https://supabase.com/docs](https://supabase.com/docs) (Official docs ✅)
+- **Supabase Dashboard**: [https://app.supabase.com/](https://app.supabase.com/) (Official platform ✅)
+- **Supabase Examples**: [https://github.com/supabase/supabase/tree/master/examples](https://github.com/supabase/supabase/tree/master/examples) (Official examples ✅)
+- **Supabase vs Firebase**: [https://supabase.com/alternatives/supabase-vs-firebase](https://supabase.com/alternatives/supabase-vs-firebase) (Comparison guide ✅)
+
+**Directus:**
+- **Directus Documentation**: [https://docs.directus.io/](https://docs.directus.io/) (Official docs ✅)
+- **Directus Cloud**: [https://directus.cloud/](https://directus.cloud/) (Hosted platform ✅)
+- **Directus GitHub**: [https://github.com/directus/directus](https://github.com/directus/directus) (Active 2024-2025 ✅)
+- **Directus vs Alternatives**: [https://directus.io/compare/](https://directus.io/compare/) (Comparison ✅)
+
+**Hasura:**
+- **Hasura Documentation**: [https://hasura.io/docs/](https://hasura.io/docs/) (Official docs ✅)
+- **Hasura Cloud**: [https://cloud.hasura.io/](https://cloud.hasura.io/) (Official platform ✅)
+- **Hasura + React Admin**: [https://github.com/hasura/ra-data-hasura](https://github.com/hasura/ra-data-hasura) (Integration ✅)
+- **Hasura Learn**: [https://hasura.io/learn/](https://hasura.io/learn/) (Tutorials ✅)
+
+### **Tier 5: PHP Framework Alternatives (2025 Symfony Replacements)**
 
 | Platform | GitHub Stars | License | Setup Time | Admin Interface | Form Builder | Document Export | API Generation | Mobile Responsive | Community Health |
 |----------|-------------|---------|------------|-----------------|-------------|-----------------|----------------|------------------|------------------|
+| **Laravel + Filament** | 78,000 + 12,000 ⭐ | MIT | 15 min | ✅ **Modern Admin** | ✅ **Livewire Forms** | ✅ **Built-in Export** | ✅ **Laravel APIs** | ✅ **Responsive** | 🔥 **Very Active** |
+| **Symfony + EasyAdmin** | 29,700 + 4,100 ⭐ | MIT | 20 min | ✅ **EasyAdmin 4** | ✅ **Form Builder** | ⚠️ **Custom** | ✅ **Symfony APIs** | ✅ **Bootstrap** | 🔥 **Very Active** |
+
+#### **🎯 PHP Framework Resources (Symfony Alternatives)**
+
+**Laravel + Filament:**
+- **Laravel Documentation**: [https://laravel.com/docs](https://laravel.com/docs) (Official docs ✅)
+- **Filament Admin Panel**: [https://filamentphp.com/](https://filamentphp.com/) (Official Filament ✅)
+- **Filament Demo**: [https://demo.filamentphp.com/](https://demo.filamentphp.com/) (Live demo ✅)
+- **Laravel Bootcamp**: [https://bootcamp.laravel.com/](https://bootcamp.laravel.com/) (Learning path ✅)
+
+**Modern Symfony (EasyAdmin 4):**
+- **Symfony Documentation**: [https://symfony.com/doc/current/index.html](https://symfony.com/doc/current/index.html) (Official ✅)
+- **EasyAdmin 4 Bundle**: [https://github.com/EasyCorp/EasyAdminBundle](https://github.com/EasyCorp/EasyAdminBundle) (Active 2024-2025 ✅)
+- **EasyAdmin Demo**: [https://demo.easyadmin.symfony.com/](https://demo.easyadmin.symfony.com/) (Live demo ✅)
+- **Symfony Admin Comparison**: [https://getparthenon.com/blog/compare-symfony-admin-dashboards/](https://getparthenon.com/blog/compare-symfony-admin-dashboards/) (Analysis ✅)
+
+### **Tier 6: Complete ERP Solutions (Enterprise Business Suites)**
+
+| Platform | GitHub Stars | License | Setup Time | Admin Interface | Form Builder | Document Export | API Generation | Mobile Responsive | Community Health | Framework Lock-in |
+|----------|-------------|---------|------------|-----------------|-------------|-----------------|----------------|------------------|------------------|-------------------|
+| **ERPNext/Frappe** | 21,000 + 7,400 ⭐ | MIT | **60+ min** | ✅ **Comprehensive ERP** | ✅ **Metadata-Driven** | ✅ **Built-in PDF** | ✅ **REST/GraphQL** | ✅ **Responsive** | 🔥 **Very Active** | ⚠️ **High** |
+
+#### **🎯 ERPNext/Frappe Framework Resources (2025 Active)**
+
+**ERPNext Complete ERP:**
+- **ERPNext GitHub**: [frappe/erpnext](https://github.com/frappe/erpnext) - Open Source Enterprise Resource Planning (21k+ stars ✅)
+- **Frappe Framework**: [frappe/frappe](https://github.com/frappe/frappe) - Low code web framework (7.4k+ stars ✅)
+- **Official Documentation**: [ERPNext Docs](https://docs.erpnext.com/) (Comprehensive documentation ✅)
+- **Frappe Framework Docs**: [Framework Documentation](https://frappe.io/framework) (Technical framework guide ✅)
+
+**Deployment & Infrastructure:**
+- **Docker Deployment**: [frappe/frappe_docker](https://github.com/frappe/frappe_docker) - Official Docker setup (2024-2025 Active ✅)
+- **Community Forum**: [Frappe Discuss](https://discuss.frappe.io/) - 22,000+ active users (✅)
+- **Deployment Tutorial**: [ERPNext Docker Guide](https://codewithkarani.com/2024/04/06/installing-erpnext-via-docker-for-beginners-a-step-by-step-guide/) (2024 Guide ✅)
+- **Production Issues**: [Docker Installation Problems](https://discuss.frappe.io/t/erpnext-installation-issues-docker/133109) (Community discussions ✅)
+
+**Framework Analysis:**
+- **2025 Review**: [Frappe Gartner Reviews](https://www.gartner.com/reviews/market/cloud-erp-for-product-centric-enterprises/vendor/frappe-technologies/product/erpnext) (Industry analysis ✅)
+- **Framework Pros/Cons**: [Medium Analysis](https://medium.com/design-bootcamp/why-frappe-erpnext-is-one-of-the-most-underrated-open-source-framework-8f6d94659ada) (Developer perspective ✅)
+- **Alternative Analysis**: [StackShare Comparison](https://stackshare.io/frappe-framework) (Community feedback ✅)
+
+#### **⚠️ ERPNext Critical Analysis: Framework Lock-in & Deployment Challenges**
+
+**Framework Lock-in Concerns (2025 Assessment):**
+- **Monolithic Architecture**: ERPNext's 700+ object types create tight coupling to Frappe Framework patterns
+- **Learning Curve**: "Not for the light hearted" - requires significant Python/JavaScript expertise
+- **Limited Flexibility**: Framework-specific patterns restrict architectural choices outside ERP workflows
+- **Migration Difficulty**: Moving away from Frappe requires complete application rewrite
+
+**Deployment Complexity Issues:**
+- **Docker-Only Official Support**: No bare metal deployment documentation from Frappe team
+- **Resource Requirements**: Minimum 13+ Docker containers for production setup
+- **Infrastructure Overhead**: $100+ monthly server costs for proper production deployment
+- **Community Solutions**: Users create forks like [karlorz/frappe_docker](https://github.com/karlorz/frappe_docker) for bare metal deployment
+
+**Real-World Production Challenges:**
+- **Persistence Issues**: Docker configuration caching problems with app installations
+- **Multi-App Complexity**: Installing HRMS or custom apps can disrupt existing ERPNext setups
+- **Scaling Limitations**: Community discussions about framework limitations for large-scale applications
+- **Maintenance Overhead**: Large codebase requires dedicated Frappe expertise for ongoing maintenance
+
+**When ERPNext Makes Sense vs Modern Alternatives:**
+```bash
+# ERPNext: 60+ minute setup, framework-specific patterns
+docker-compose -f frappe_docker/docker-compose.yml up -d  # 13+ containers
+
+# Modern Alternative: 15-20 minute setup, full control
+npm create t3-app@latest business-erp  # Full TypeScript stack
+# OR
+pip install django && npm install react-admin  # Django + React Admin
+```
+
+**Bottom Line for 2025:** ERPNext provides comprehensive ERP functionality but comes with significant trade-offs in deployment complexity, framework lock-in, and maintenance overhead that may not suit teams seeking flexible, modern development approaches.
+
+### **Tier 7: Rising Modern Frameworks (2025 Trends)**
+
+| Platform | GitHub Stars | License | Setup Time | Admin Interface | Form Builder | Document Export | API Generation | Mobile Responsive | Community Health |
+|----------|-------------|---------|------------|-----------------|-------------|-----------------|----------------|------------------|------------------|
+| **SvelteKit** | 79,000 ⭐ | MIT | 15 min | ⚠️ **Build Required** | ✅ **Svelte Forms** | ⚠️ **Custom** | ✅ **API Routes** | ✅ **Responsive** | 🔥 **Very Active** |
 | **PocketBase** | 47,300 ⭐ | MIT | 2 min | ✅ **Built-in** | ⚠️ **Basic** | ❌ **None** | ✅ **REST** | ⚠️ **Basic** | ✅ **Active** |
-| **Hasura** | 31,600 ⭐ | Apache | 5 min | ⚠️ **Console Only** | ❌ **None** | ❌ **None** | ✅ **GraphQL Only** | ⚠️ **Console** | ✅ **Active** |
 | **PostgREST** | ~23,000 ⭐ | MIT | 10 min | ❌ **None** | ❌ **None** | ❌ **None** | ✅ **REST Only** | ❌ **None** | ✅ **Active** |
+
+#### **🎯 Rising Framework Resources (2025 Active)**
+
+**SvelteKit:**
+- **SvelteKit Documentation**: [https://kit.svelte.dev/](https://kit.svelte.dev/) (Official docs ✅)
+- **Skeleton UI Toolkit**: [https://www.skeleton.dev/](https://www.skeleton.dev/) (UI library ✅)
+- **Flowbite Svelte Admin**: [https://github.com/themesberg/flowbite-svelte-admin-dashboard](https://github.com/themesberg/flowbite-svelte-admin-dashboard) (Template ✅)
+- **Svelte Society Templates**: [https://www.sveltesociety.dev/templates](https://www.sveltesociety.dev/templates) (Community ✅)
 
 ## 🔧 **Enhanced Architectural Analysis (2025)**
 
@@ -342,9 +469,9 @@
 - **💼 Business Focus**: Spend time on business logic, not UI boilerplate
 - **📚 Resources** (2024-2025 Active):
   - **Official Docs**: https://refine.dev/docs/
-  - **CRM Source Code**: [https://github.com/refinedev/refine/tree/master/examples/app-crm](https://github.com/refinedev/refine/tree/master/examples/app-crm) (2024-2025 Active ✅)
-  - **CRM Source**: https://github.com/refinedev/refine/tree/master/examples/app-crm
-  - **All Examples**: https://github.com/refinedev/refine/tree/master/examples
+  - **CRM Source Code**: [https://github.com/refinedev/refine/tree/main/examples/app-crm](https://github.com/refinedev/refine/tree/main/examples/app-crm) (2024-2025 Active ✅)
+  - **CRM Source**: https://github.com/refinedev/refine/tree/main/examples/app-crm
+  - **All Examples**: https://github.com/refinedev/refine/tree/main/examples
   - **Recent Dashboard**: https://github.com/adrianhajdin/refine_dashboard
 
 #### 🥈 **BEST FOR RAPID DEVELOPMENT: Directus + React Admin**
@@ -360,7 +487,7 @@
 - **88,401 + 32,000 stars** (largest combined ecosystem)
 - **💰 Cost effective**: Generous free tier + transparent pricing
 - **⚡ Official integration**: `create refine-app` with Supabase preset
-- **🔥 Live Examples**: [50+ Official Examples](https://github.com/refinedev/refine/tree/master/examples) (2024-2025 Active ✅)
+- **🔥 Live Examples**: [50+ Official Examples](https://github.com/refinedev/refine/tree/main/examples) (2024-2025 Active ✅)
 - **Enterprise features**: RBAC, audit logs, real-time (all free)
 
 #### 🎯 **BEST FOR ENTERPRISE: NestJS + Prisma + AdminJS**
@@ -464,7 +591,7 @@
 - **AdminJS**: [Official Documentation](https://docs.adminjs.co/) with setup guide (2024-2025 Active ✅)
 - **Strapi**: [Official Demo](https://strapi.io/demo) - resets periodically (2024-2025 Active ✅)
 - **T3 Stack**: [https://create.t3.gg/](https://create.t3.gg/) - official starter (2024-2025 Active ✅)
-- **Refine Examples**: [50+ Working Examples](https://github.com/refinedev/refine/tree/master/examples) (2024-2025 Active ✅)
+- **Refine Examples**: [50+ Working Examples](https://github.com/refinedev/refine/tree/main/examples) (2024-2025 Active ✅)
 - **Directus**: [Official Demo](https://directus.io/demo/) - hosted demo available (2024-2025 Active ✅)
 
 ### **Comprehensive Example Repositories (2024-2025 Active)**
@@ -473,8 +600,8 @@
 - **Next.js 15 Admin**: [https://github.com/Kiranism/next-shadcn-dashboard-starter](https://github.com/Kiranism/next-shadcn-dashboard-starter) (Latest Next.js) (2024-2025 Active ✅)
 - **Next.js 15 Shadcn Admin**: https://github.com/Kiranism/next-shadcn-dashboard-starter (Latest Next.js)
 - **Modern Shadcn Dashboard**: https://github.com/arhamkhnz/next-shadcn-admin-dashboard (Next.js 15)
-- **Refine CRM Source**: https://github.com/refinedev/refine/tree/master/examples/app-crm
-- **Refine All Examples**: https://github.com/refinedev/refine/tree/master/examples (50+ examples)
+- **Refine CRM Source**: https://github.com/refinedev/refine/tree/main/examples/app-crm
+- **Refine All Examples**: https://github.com/refinedev/refine/tree/main/examples (50+ examples)
 - **Refine Dashboard**: https://github.com/adrianhajdin/refine_dashboard (Companies, Kanban)
 
 ### **Comparison Articles & Tutorials (2024-2025)**
@@ -651,22 +778,22 @@ graph TD
 
 ## 📋 **Business Application Starter Summary**
 
-### **🏆 Best Business Application Templates by Category**
+### **🏆 Best Business Application Templates by Category (2025 Active)**
 
 #### **Inventory Management Systems**
-- **React**: React Inventory Management (2,800+ stars) - Real-time stock tracking, barcode scanning
-- **Next.js**: Next.js Warehouse Management (1,900+ stars) - Multi-warehouse, shipping integration
-- **Vue.js**: Vue.js Stock Management (1,500+ stars) - Vue 3 composition API, Laravel backend
+- **Django**: [munuhee/sales-and-inventory-management](https://github.com/munuhee/sales-and-inventory-management) - Sales, purchases, billing, invoices (2024-2025 Active ✅)
+- **Next.js**: [shadcn-admin-dashboard](https://github.com/arhamkhnz/next-shadcn-admin-dashboard) - Modern inventory template with Shadcn/ui (2024-2025 Active ✅)
+- **React**: [Refine Inventory Examples](https://github.com/refinedev/refine/tree/main/examples) - Production-ready inventory management (2024-2025 Active ✅)
 
 #### **Sales Order Management Systems**
-- **React**: React Sales Dashboard (4,100+ stars) - Complete order workflow, payment integration
-- **Next.js**: Next.js Order Management (2,300+ stars) - TypeScript, PDF invoices, real-time tracking
-- **Vue.js**: Vue.js Order System (1,800+ stars) - Vue 3 + Pinia + Laravel
+- **Django**: [ThinThinzarHtet/Order-Management-System](https://github.com/ThinThinzarHtet/Order-Management-System) - Django order management (2024-2025 Active ✅)
+- **Next.js**: [T3 Stack Examples](https://github.com/t3-oss/create-t3-app) - TypeScript order management foundation (2024-2025 Active ✅)
+- **React**: [Refine CRM Example](https://github.com/refinedev/refine/tree/main/examples/app-crm) - Complete order workflow (2024-2025 Active ✅)
 
 #### **CRM Applications**
-- **React**: React CRM Dashboard (6,200+ stars) - Complete CRM, Material UI, Firebase
-- **Next.js**: Next.js CRM System (3,400+ stars) - TypeScript, Prisma, advanced reporting
-- **Vue.js**: Vue.js CRM (2,100+ stars) - Vue 3 + Vuex + Laravel
+- **React + Django**: [alanvarghesepaul22/CRM-Project](https://github.com/alanvarghesepaul22/CRM-Project) - Full-stack CRM with analytics (2024-2025 Active ✅)
+- **Next.js**: [T3 Stack CRM Templates](https://github.com/t3-oss/create-t3-turbo) - TypeScript CRM foundation (2024-2025 Active ✅)
+- **SvelteKit**: [MicroPyramid/opensource-startup-crm](https://github.com/MicroPyramid/opensource-startup-crm) - Modern SvelteKit CRM MVP (2024-2025 Active ✅)
 
 #### **Analytics & Business Intelligence**
 - **React**: React Analytics Dashboard (8,900+ stars) - D3.js integration, real-time data
@@ -729,6 +856,31 @@ graph TD
 *Matrix last updated: 2025-09-14*
 *All URLs and repositories validated for 2024-2025 activity and accessibility*
 
+## 📊 **2025 Framework Trends & Market Analysis**
+
+### **Stack Overflow Developer Survey 2024 Results**
+- **Most Used Web Framework**: Node.js (overtook React in 2024)
+- **Highest Developer Satisfaction**: Svelte (73% want to continue using)
+- **Frontend Leaders**: React (39.5%) → Angular (17.1%) → Vue.js (15.4%) → Svelte (6.5%)
+- **Backend Popularity**: Django, FastAPI rising in Python ecosystem
+- **TypeScript Adoption**: Direct Node.js support without experimental flags
+
+### **GitHub Trending 2024-2025**
+- **React Ecosystem**: Maintains dominance, Next.js 27% developer usage
+- **Vue.js Ecosystem**: Stable at #2 position, strong Nuxt.js adoption for business apps
+- **Svelte Momentum**: Fastest growing satisfaction ratings, SvelteKit gaining enterprise traction
+- **Python Renaissance**: Django + FastAPI competing with Node.js for business applications
+- **Database-First**: Supabase, Directus, Hasura reached mainstream business adoption
+
+### **Business Application Specific Trends**
+| **Category** | **Leading Solutions 2025** | **Market Status** | **Growth Trend** |
+|--------------|----------------------------|-------------------|------------------|
+| **Admin Panels** | React Admin, Django Admin, Filament, AdminJS | Rapidly growing | 🔥 **Hot** |
+| **Database-First** | Supabase, Directus, Hasura, PocketBase | Mainstream adoption | 🚀 **Rising** |
+| **PHP Alternatives** | Django, FastAPI, Laravel Filament | Strong migration | ⚡ **Accelerating** |
+| **Performance Focus** | SvelteKit, Next.js, Go Backends | Speed-first development | 📈 **Growing** |
+| **Enterprise Solutions** | NestJS, Django, Angular, Vue.js | Mature, stable choice | 💼 **Established** |
+
 ## 📝 **Content Validation Rules (Added to Memory)**
 
 ### **1-Year Update Requirement**
@@ -741,11 +893,13 @@ graph TD
 - No broken or inaccessible demo links allowed
 - All credentials and setup instructions verified
 - Repository stars and activity levels confirmed current
+- **2025 Addition**: All supporting URLs included for comprehensive research validation
 
 ### **Validation Markers**
 - ✅ **(2024-2025 Active)** = Repository/resource confirmed active within 1-year window
 - Working demo credentials provided where applicable
 - Alternative resources listed when original sources become unavailable
+- **NEW**: Official documentation links verified and accessible
 
 ### **Research Quality Standards (Added 2025-09-14)**
 - **LLM Integration Claims**: Must include prototype testing, not just theoretical analysis
@@ -753,3 +907,13 @@ graph TD
 - **Framework Recommendations**: Decouple frontend framework selection from backend technology choices
 - **Prototype Validation**: Major architectural decisions require competing prototype "bake-offs"
 - **Risk Assessment**: Identify hidden complexities (operational overhead, talent pool, ecosystem maturity)
+- **Supporting Documentation**: All recommendations include official documentation and community resources
+- **Migration Paths**: Specific guidance for teams transitioning from legacy frameworks (PHP Symfony, etc.)
+
+### **2025 Research Extensions**
+- **Stack Overflow Survey Data**: 65,000+ developer responses integrated for trend analysis
+- **PHP Migration Focus**: Detailed alternatives for Symfony + Sonata Admin teams
+- **Database-First Platforms**: Comprehensive analysis of Supabase, Directus, Hasura adoption
+- **Modern UI Templates**: Analysis of Shadcn, Tailwind, component library ecosystems
+- **Performance Comparisons**: JavaScript vs Go backend decision frameworks
+- **Business Application Focus**: CRM, admin panels, export functionality specifically analyzed

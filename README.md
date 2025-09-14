@@ -75,7 +75,7 @@ npm i -g @nestjs/cli && nest new sales-orders-api
 ### **Working Demos**
 - **AdminJS**: [demo.adminjs.co](https://demo.adminjs.co/) (example@adminjs.co / password)
 - **T3 Stack**: [create.t3.gg](https://create.t3.gg/) (official starter)
-- **Refine Examples**: [50+ Examples](https://github.com/refinedev/refine/tree/master/examples)
+- **Refine Examples**: [50+ Examples](https://github.com/refinedev/refine/tree/main/examples)
 
 ### **Research Documentation**
 - **[Main Results](research/comparison-matrix.md)** - Compact, actionable framework guide
